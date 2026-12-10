@@ -13,13 +13,13 @@
 
 
 ## The Purpose of this Repository
-This repository explores how satellite imagery can be used to visualize the impacts of the January 2025 Eaton and Palisades Fires in Los Angeles County. Using Landsat 8 surface reflectance data and fire perimeter data, it creates true color and false color images and maps the burn scars alongside the official fire boundaries.
+This repository explores how satellite imagery can be used to visualize the impacts of the January 2025 Eaton and Palisades Fires in Los Angeles County. Using Landsat 8 surface reflectance data and fire perimeter data, it creates true color and false color images and maps the burn scars alongside the official fire boundaries. It also examines the socio-economic characterstics of the communities that were affected by the fires.
 
-The analysis has two parts:
+As stated, the analysis has two parts:
 
 - **False Color Analysis:** True and false color image visualization of the fire scars and perimeters using Landsat 8 satellite imagery data. 
 
-**Environmental Justice Analysis:** Examining the socioedemographic characteristics of fire-affected communities using the CDC/ATSDR Environmental Justice Index.
+- **Environmental Justice Analysis:** Examining the socioedemographic characteristics of fire-affected communities using the CDC/ATSDR Environmental Justice Index.
 
 
 
