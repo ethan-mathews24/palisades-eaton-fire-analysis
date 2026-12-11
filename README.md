@@ -12,7 +12,7 @@
 
 
 
-## The Purpose of this Repository
+## Purpose of this Repository
 This repository explores how satellite imagery can be used to visualize the impacts of the January 2025 Eaton and Palisades Fires in Los Angeles County. Using Landsat 8 surface reflectance data and fire perimeter data, it creates true color and false color images and maps the burn scars alongside the official fire boundaries. It also examines the socio-economic characterstics of the communities that were affected by the fires.
 
 As stated, the analysis has two parts:
@@ -45,19 +45,7 @@ As stated, the analysis has two parts:
 
 
 
-## Package Dependencies
-
-- `pandas` - Data manipulation
-- `geopandas` - Vector geospatial data handling
-- `matplotlib` - Data visualization and plotting
-- `numpy` - Numerical operations
-- `xarray` - Multi-dimensional array handling
-- `rioxarray` -  Geospatial raster data.
-- `contextily` - Map tiles for basemaps
-
-
-
-## Repository Structure 
+## File Structure 
 ```
 palisades-eaton-fire-analysis
 ├── images
@@ -70,14 +58,39 @@ palisades-eaton-fire-analysis
 └── README.md
 ```
 
+## Repository Contents
+
+  - The `images` folder contains images that were used for the README and the results section.
+  - The `notebooks` folder contains two notebooks used for this project: `ej_analysis.ipynb` and `false-color-analysis.ipynb`. Each notebook is titled according to the analysis it was used for. 
+
+
+
+## Package Dependencies
+
+- `pandas` - Data manipulation
+- `geopandas` - Vector geospatial data handling
+- `matplotlib` - Data visualization and plotting
+- `numpy` - Numerical operations
+- `xarray` - Multi-dimensional array handling
+- `rioxarray` -  Geospatial raster data.
+- `contextily` - Basemaps
+
+
+
 ## Results
 
 ![](images/false.png)
 
+> The map shows a false color image of the Los Angeles area captured by Landsat 8 on February 23, 2025, overlaid with the perimeters of the Palisades Fire (orange) and Eaton Fire (red)
+
+
 ![](images/eji-map.png)
 
+> The maps above compare the minority population percentile rank of census tracts within each fire perimeter. This percentile rank shows how each tract compares to all other census tracts in the United States, not the percentage of residents who belong to a minority group
 
-## Data
+
+
+## Data Information/Access
 
 **Fire Perimeter Data**
 The data was retrieved from the [County of Los Angeles Enterprise GIS](https://egis-lacounty.hub.arcgis.com/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about), which was pulled from CAL FIRE's Historical Fire Perimeter Dataset. It was downloaded as two separate shapefiles, one for each fire.
@@ -95,13 +108,19 @@ The data was retrieved from the [Environmental Justice Index](https://www.atsdr.
 This dataset is not included in the GitHub repository and can be accessed [here](https://www.atsdr.cdc.gov/place-health/php/eji/eji-data-download.html).
 
 
+## Authors and Contributors 
+
+- Author: [Ethan Mathews](https://github.com/ethan-mathews24)
+- Contributor: [Carmen Galaz García](https://github.com/carmengg)
+
+
 
 ## References
 
-Centers for Disease Control and Prevention, Agency for Toxic Substances and Disease Registry. (2024, December 2). EJI data download. https://www.atsdr.cdc.gov/place-health/php/eji/eji-data-download.html
+Centers for Disease Control and Prevention, Agency for Toxic Substances and Disease Registry. (2024, December 2). **EJI data download.** https://www.atsdr.cdc.gov/place-health/php/eji/eji-data-download.html
 
-Los Angeles County. (2025). Palisades and Eaton dissolved fire perimeters (2025) [GIS dataset]. *Los Angeles County Enterprise GIS.* https://egis-lacounty.hub.arcgis.com/datasets/lacounty::palisades-and-eaton-dissolved-fire-perimeters-2025
+Los Angeles County. (2025). Palisades and Eaton dissolved fire perimeters (2025) [GIS dataset]. **Los Angeles County Enterprise GIS.** https://egis-lacounty.hub.arcgis.com/datasets/lacounty::palisades-and-eaton-dissolved-fire-perimeters-2025
 
-Microsoft. (n.d.). Landsat Collection 2 Level-2. *Microsoft Planetary Computer.* https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+Microsoft. (n.d.). Landsat Collection 2 Level-2. **Microsoft Planetary Computer.** https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
 
-Galaz García, C. (2025). EDS 220: Working with Environmental Datasets [Course website]. Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
+Galaz García, C. (2025). EDS 220: Working with Environmental Datasets [Course website]. **Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara**.** https://meds-eds-220.github.io/MEDS-eds-220-course/
