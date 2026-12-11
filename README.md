@@ -41,13 +41,27 @@ As stated, the analysis has two parts:
 - Creating maps to visualize socioeconomic disparities across both fire areas
 - Analyzing environmental justice metrics to understand communities affected by the fires
 
-This project was completed for EDS 220: Working with Environmental Datasets at the Bren School of Environmental Science & Management, UC Santa Barbara.
+**Note**:This project was completed for EDS 220: Working with Environmental Datasets at the Bren School of Environmental Science & Management, UC Santa Barbara.
+
+
+
+## Package Dependencies
+
+- `pandas` - Data manipulation
+- `geopandas` - Vector geospatial data handling
+- `matplotlib` - Data visualization and plotting
+- `numpy` - Numerical operations
+- `xarray` - Multi-dimensional array handling
+- `rioxarray` -  Geospatial raster data.
+- `contextily` - Map tiles for basemaps
+
 
 
 ## Repository Structure 
 ```
 palisades-eaton-fire-analysis
 ├── images
+|   ├── eji_map.png
 │   └── false.png
 ├── LICENSE
 ├── notebooks
@@ -59,6 +73,8 @@ palisades-eaton-fire-analysis
 ## Results
 
 ![](images/false.png)
+
+![](images/eji-map.png)
 
 
 ## Data
@@ -77,18 +93,6 @@ Neither dataset is included in the GitHub repository. They can be accessed throu
 The data was retrieved from the [Environmental Justice Index](https://www.atsdr.cdc.gov/place-health/php/eji/eji-data-download.html) (EJI) tool produced by the Centers for Disease Control and Prevention (CDC) and the Agency for Toxic Substances and Disease Registry (ATSDR). The analysis uses 2024 data specific to California. It measures the cumulative impacts of environmental burden on human health and health equity.
 
 This dataset is not included in the GitHub repository and can be accessed [here](https://www.atsdr.cdc.gov/place-health/php/eji/eji-data-download.html).
-
-
-
-## Package Dependencies
-
-- `pandas` - Data manipulation
-- `geopandas` - Vector geospatial data handling
-- `matplotlib` - Data visualization and plotting
-- `numpy` - Numerical operations
-- `xarray` - Multi-dimensional array handling
-- `rioxarray` -  Geospatial raster data.
-- `contextily` - Map tiles for basemaps
 
 
 
